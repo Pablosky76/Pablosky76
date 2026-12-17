@@ -1,13 +1,29 @@
-<h1 align="center">Hola 👋, me llamo Pablo</h1>
-<h3 align="center">Soy un programador Full Stack apasionado.</h3>
+# Pablo Gutiérrez Mata
 
-- 💬 Preguntame sobre **html, css, javascript, java, python, sql y uml**
+**QA Automation Junior | Cypress | API Testing | CI/CD**
 
-- 📫 Contacto **pablogmdev@proton.me**
+Málaga, España · [Portfolio](https://portfolio-3d-9mtr.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/pablogutierrezmata) · [pablogmdev@proton.me](mailto:pablogmdev@proton.me)
 
-<h3 align="left">
-<p align="left">
-</p>
+Automatizo pruebas E2E con Cypress, valido APIs con Postman y ejecuto regresiones en GitHub Actions. Soy técnico superior en DAM. Hice mis prácticas de QA en Qualisophy (sept. 2025 – dic. 2025) y completé el Cypress Automation Bootcamp (jun. 2026).
 
-<h3 align="left">Lenguajes y herramientas:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://developer.apple.com/swift/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swift/swift-original.svg" alt="swift" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> </p>
+## Una regresión que mantengo con Cypress
+
+En mi portfolio 3D, Cypress rechazó un clic en la puerta del castillo. Al revisar la vista móvil vi que el botón de la mochila tapaba el acceso. Moví el marcador y conservé el clic sin forzarlo. [MOV-08](https://github.com/Pablosky76/portfolio-qa-cypress/blob/3b55e5fc7423116c7160b04d189436471413d4a6/cypress/e2e/personaje/pantallas.cy.js#L87-L102) comprueba la entrada, la salida a la plaza y la vuelta a la portada con el guardado activado.
+
+[134 casos aprobados en Chrome el 17/12/2026](https://github.com/Pablosky76/portfolio-qa-cypress/actions/runs/50035400420). Los ocho casos de smoke forman parte de la regresión. Para MOV-08 se simuló una ventana de 390 × 844. La validación táctil en dispositivos físicos sigue pendiente.
+
+[Leer el caso](https://portfolio-3d-9mtr.vercel.app/proyecto) · [Ver la suite](https://github.com/Pablosky76/portfolio-qa-cypress) · [Revisar el workflow](https://github.com/Pablosky76/portfolio-qa-cypress/blob/3b55e5fc7423116c7160b04d189436471413d4a6/.github/workflows/cypress.yml)
+
+## Otros proyectos de QA
+
+- **[Footer Shop](https://github.com/Pablosky76/Cypress_bootcamp_Abril_2026) · Bootcamp de Cypress.** Automaticé el inicio de sesión, la búsqueda y el carrito de una tienda de demostración. En la API comprobé catálogo, paginación y detalle de productos. El workflow de GitHub Actions ejecuta la parte de API. [Ejecución de API](https://github.com/Pablosky76/Cypress_bootcamp_Abril_2026/actions/runs/27160213207).
+- **[FamiliaConecta](https://github.com/Pablosky76/familiaconecta-qa-cypress) · Proyecto de demostración.** Probé una aplicación ficticia de coordinación de cuidados. Verifiqué que una solicitud pendiente no apareciera como confirmada mediante pruebas de interfaz y reglas de negocio simuladas.
+- **[Rick and Morty](https://github.com/Pablosky76/Test-Postman) · Práctica con Postman.** Preparé una colección de cuatro peticiones para la API de Rick and Morty. Dos incluyen scripts de comprobación.
+
+## Herramientas y formación
+
+- **Uso demostrado en proyectos** — Cypress, JavaScript, Pruebas E2E, Pruebas de API, Postman, Git, GitHub Actions, Mochawesome, axe-core.
+- **Prácticas y formación** — TestRail, Jira, Newman, Selenium WebDriver, Java, Jest, GitLab CI/CD, SQL, Android.
+- **Aprendizaje actual** — Estoy aprendiendo Playwright para comparar cómo se comporta un mismo recorrido en distintos navegadores.
+
+Español nativo. Inglés B2 autodeclarado, sin certificación oficial.
